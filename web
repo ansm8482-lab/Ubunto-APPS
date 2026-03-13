@@ -1,0 +1,50 @@
+
+OSWAP
+sudo docker run --rm -p 3000:3000 bkimminich/juice-shop
+http://localhost:3000/#/
+user: admin 
+pass: password
+
+BWAPP
+sudo docker run -d -p 8080:80 --name bwapp raesene/bwapp
+http://localhost:8080/install.php
+usname:bee
+pass:bug
+
+DVWA
+sudo docker run -d -p 8080:80 vulnerables/web-dvwa
+http://localhost:8080/setup.php
+
+
+
+VMware 
+
+metaspoloitbable
+
+sudo cp ~/Downloads/metasploitable-linux-2.0.0/Metasploitable2-Linux/Metasploitable.vmdk /tmp/metasploitable.vmdk
+
+sudo chmod 666 /tmp/metasploitable.vmdk
+
+
+
+
+
+
+metasploit_from_work
+nikto -h 192.168.122.43
+ searchsploit apache 2.2.8
+target =Apache + PHP < 5.3.12 / < 5.4.2 - Remote Code E | php/remote/29316.py
+search CVE-2012-1823
+
+
+
+
+
+
+
+
+
+
+
+
+
